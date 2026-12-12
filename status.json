@@ -1,0 +1,458 @@
+{
+ "project": "Ballistic",
+ "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
+ "started": "2026-12-12T19:45:00+10:00",
+ "updated": "2026-12-12T20:04:44+10:00",
+ "now": {
+  "text": "Ball physics, athlete movement and throwing",
+  "phase": "Phase 1 · Movement, throwing, aim line",
+  "since": "2026-12-12T19:55:02+10:00"
+ },
+ "phases": [
+  {
+   "id": "p0",
+   "name": "Phase 0 · Project setup",
+   "desc": "Godot project, autoloads, input, theme, loading screen, tests, capture",
+   "tasks": [
+    {
+     "name": "Godot project, autoloads and folder layout",
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T19:45:00+10:00",
+     "done": "2026-12-12T19:55:02+10:00"
+    },
+    {
+     "name": "Input map with rebinding and settings",
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T19:45:00+10:00",
+     "done": "2026-12-12T19:55:02+10:00"
+    },
+    {
+     "name": "UI theme: chamfered panels, fonts, custom cursor",
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T19:45:00+10:00",
+     "done": "2026-12-12T19:55:02+10:00"
+    },
+    {
+     "name": "Animated loading screen with threaded loading",
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T19:45:00+10:00",
+     "done": "2026-12-12T19:55:02+10:00"
+    },
+    {
+     "name": "Test runner and screenshot capture tools",
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T19:45:00+10:00",
+     "done": "2026-12-12T19:55:02+10:00"
+    },
+    {
+     "name": "Private GitHub repo and first push",
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T19:45:00+10:00",
+     "done": "2026-12-12T19:55:02+10:00"
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "name": "Phase 1 · Movement, throwing, aim line",
+   "desc": "The core feel: running, charging, curving and the skill-based aim arc",
+   "tasks": [
+    {
+     "name": "Ball physics: gravity, drag, Magnus curve, bounces",
+     "status": "active",
+     "w": 2,
+     "started": "2026-12-12T19:55:02+10:00",
+     "pct": 70
+    },
+    {
+     "name": "Athlete movement, facing and stamina",
+     "status": "active",
+     "w": 2,
+     "started": "2026-12-12T19:55:02+10:00",
+     "pct": 60
+    },
+    {
+     "name": "Charged, curved and wobbling throws",
+     "status": "active",
+     "w": 2,
+     "started": "2026-12-12T19:55:02+10:00",
+     "pct": 60
+    },
+    {
+     "name": "Over-the-shoulder camera with zoom and collision",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Partial aim line (35% of the flight, jitter)",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Physics and aim-line tests",
+     "status": "todo",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "name": "Phase 2 · Rules and match flow",
+   "desc": "Catches, dodges, outs, returns, rounds, 1v1 / 3v3 / 5v5",
+   "tasks": [
+    {
+     "name": "Timed catches, perfect catches and fumbles",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Dodges with invulnerability, duck and hop",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Blocking with a held ball",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Outs, sideline queue and returns",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Rounds, best of 5, overtime and line faults",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Grey-box arena and match scene",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Rule tests for every edge case",
+     "status": "todo",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "name": "Phase 3 · Bots that play like people",
+   "desc": "Perception, personalities, human mistakes, team play, tiers",
+   "tasks": [
+    {
+     "name": "Perception: view cones, reaction times",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Personalities and archetypes",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Human mistakes: misreads, fumbles, panic dodges",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Team play at higher tiers",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Tier scaling",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "200-match bot simulation and stats",
+     "status": "todo",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "name": "Phase 4 · Character, rig and animation",
+   "desc": "Detailed athlete, 25 wearables, mocap + hand-keyed clips with weight",
+   "tasks": [
+    {
+     "name": "Study real throwing, catching and dodging footage",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Base athlete model with LODs",
+     "status": "todo",
+     "w": 3
+    },
+    {
+     "name": "25 wearables (hats, tops, shoes...)",
+     "status": "todo",
+     "w": 3
+    },
+    {
+     "name": "Rig and skin weights",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Animation set: locomotion, throws, catches, dodges, hits",
+     "status": "todo",
+     "w": 4
+    },
+    {
+     "name": "AthleteVisual: blending, IK, ragdoll hits",
+     "status": "todo",
+     "w": 3
+    },
+    {
+     "name": "Contact sheets, foot-slide and deformation checks",
+     "status": "todo",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "name": "Phase 5 · Balls, arenas and crowd",
+   "desc": "Gym, beach and warehouse, every detail modelled",
+   "tasks": [
+    {
+     "name": "Ball models for 10 skins",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "School gym arena",
+     "status": "todo",
+     "w": 3
+    },
+    {
+     "name": "Beach court at sunset",
+     "status": "todo",
+     "w": 3
+    },
+    {
+     "name": "Industrial warehouse",
+     "status": "todo",
+     "w": 3
+    },
+    {
+     "name": "Animated crowd",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Performance pass (60 fps 5v5)",
+     "status": "todo",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "name": "Phase 6 · Progression, shop and cosmetics",
+   "desc": "Coins, levels, challenges, rotating shop, tiers, stats",
+   "tasks": [
+    {
+     "name": "Coins, XP and level rewards",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Daily and weekly challenges",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Rotating shop with 3D preview",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Ranked tiers with promotion and demotion",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Ball trails and hit effects",
+     "status": "todo",
+     "w": 3
+    },
+    {
+     "name": "Stats screen",
+     "status": "todo",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "name": "Phase 7 · Menus, polish and audio",
+   "desc": "Locker-room menu, HUD, results, settings, game feel, SoundCraft SFX",
+   "tasks": [
+    {
+     "name": "3D locker-room main menu",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "HUD: rosters, stamina ring, kill feed",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Results screen with MVP",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Full settings screen",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Game feel: hit-stop, shake, slow-mo",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Sound effects made with SoundCraft",
+     "status": "todo",
+     "w": 3
+    },
+    {
+     "name": "Music",
+     "status": "todo",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "name": "Phase 8 · Tutorial and training",
+   "desc": "Guided tutorial and the training range",
+   "tasks": [
+    {
+     "name": "Step-by-step tutorial",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Training range with targets and catch machine",
+     "status": "todo",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "name": "Phase 9 · Mobile",
+   "desc": "Touch controls and phone performance",
+   "tasks": [
+    {
+     "name": "Touch controls and mobile aim assist",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "Mobile renderer preset and UI scaling",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Android and iOS export presets",
+     "status": "todo",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "name": "Phase 10 · Final quality pass",
+   "desc": "Full playthrough, performance, review loop",
+   "tasks": [
+    {
+     "name": "Scripted full playthrough",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Performance check in every arena",
+     "status": "todo",
+     "w": 1
+    },
+    {
+     "name": "Independent review loop until clean",
+     "status": "todo",
+     "w": 2
+    },
+    {
+     "name": "README and credits",
+     "status": "todo",
+     "w": 1
+    }
+   ]
+  }
+ ],
+ "agents": [
+  {
+   "name": "CharacterPipeline",
+   "status": "running",
+   "note": "Studying reference footage and setting up the mocap source",
+   "since": "2026-12-12T19:55:02+10:00"
+  }
+ ],
+ "shots": [
+  {
+   "file": "shots/20261212-200444-menu.jpg",
+   "caption": "First menu with the faceted backdrop",
+   "phase": "p0",
+   "date": "2026-12-12T20:04:44+10:00"
+  },
+  {
+   "file": "shots/20261212-200444-loading-b.jpg",
+   "caption": "Animated loading screen",
+   "phase": "p0",
+   "date": "2026-12-12T20:04:44+10:00"
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-12T20:04:44+10:00",
+   "text": "Screenshot: First menu with the faceted backdrop",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-12T20:04:44+10:00",
+   "text": "Screenshot: Animated loading screen",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-12T19:55:02+10:00",
+   "text": "Phase 0 complete: project, theme, loading screen, tests",
+   "kind": "phase"
+  },
+  {
+   "date": "2026-12-12T19:55:02+10:00",
+   "text": "Agent CharacterPipeline started on the character, rig and animation",
+   "kind": "agent"
+  },
+  {
+   "date": "2026-12-12T19:45:00+10:00",
+   "text": "Build started",
+   "kind": "start"
+  }
+ ],
+ "repo": {}
+}
