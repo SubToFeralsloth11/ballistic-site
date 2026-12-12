@@ -2,7 +2,7 @@
  "project": "Ballistic",
  "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
  "started": "2026-12-12T19:45:00+10:00",
- "updated": "2026-12-13T07:21:20+10:00",
+ "updated": "2026-12-13T07:23:14+10:00",
  "now": {
   "text": "Polishing animation from playtest feedback; beach arena modelled",
   "phase": "Phase 3 · Bots that play like people",
@@ -289,8 +289,10 @@
     },
     {
      "name": "Beach court at sunset",
-     "status": "todo",
-     "w": 3
+     "status": "done",
+     "w": 3,
+     "started": "2026-12-13T07:23:14+10:00",
+     "done": "2026-12-13T07:23:14+10:00"
     },
     {
      "name": "Industrial warehouse",
@@ -499,6 +501,12 @@
  ],
  "shots": [
   {
+   "file": "shots/20261213-072314-g-beach-play.jpg",
+   "caption": "Sunset Point beach court",
+   "phase": "p5",
+   "date": "2026-12-13T07:23:14+10:00"
+  },
+  {
    "file": "shots/20261213-072120-site-walk.jpg",
    "caption": "Walk cycle after the gait fix: heel strike, roll over the ball, pelvis dips at long strides",
    "phase": "p4",
@@ -590,6 +598,16 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-13T07:23:14+10:00",
+   "text": "Screenshot: Sunset Point beach court",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-13T07:23:14+10:00",
+   "text": "Done: Beach court at sunset",
+   "kind": "done"
+  },
   {
    "date": "2026-12-13T07:21:20+10:00",
    "text": "Playtest fixes: tutorial mouse look and compact card, walk/dodge animation bugs, shorts clipping through the jersey",
@@ -862,8 +880,18 @@
   }
  ],
  "repo": {
-  "commits": 23,
+  "commits": 25,
   "recent": [
+   {
+    "sha": "1125161",
+    "date": "2026-12-13T07:23:07+10:00",
+    "subject": "Add the beach arena scene; idle weight drift; skip bottoms parts fully under the top"
+   },
+   {
+    "sha": "33b5afa",
+    "date": "2026-12-13T07:21:28+10:00",
+    "subject": "Add export presets and mobile rendering overrides"
+   },
    {
     "sha": "c37909a",
     "date": "2026-12-13T07:21:06+10:00",
@@ -913,20 +941,10 @@
     "sha": "e435683",
     "date": "2026-12-13T06:53:42+10:00",
     "subject": "Add AthleteVisual: IK pose solver, planted-foot gait, keyed actions and outfits"
-   },
-   {
-    "sha": "7999b44",
-    "date": "2026-12-13T06:09:22+10:00",
-    "subject": "Model the balls and the gym; use ball meshes for every skin"
-   },
-   {
-    "sha": "b2107f6",
-    "date": "2026-12-13T06:09:19+10:00",
-    "subject": "Add shoes, crown, wristbands, glasses, goggles and headphones; rig every wearable"
    }
   ],
   "gd_files": 68,
-  "gd_lines": 13054,
+  "gd_lines": 13080,
   "tests": 37,
   "models": 79,
   "sounds": 135
