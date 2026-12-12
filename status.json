@@ -2,11 +2,11 @@
  "project": "Ballistic",
  "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
  "started": "2026-12-12T19:45:00+10:00",
- "updated": "2026-12-13T06:57:39+10:00",
+ "updated": "2026-12-13T07:21:20+10:00",
  "now": {
-  "text": "Modelling the beach and warehouse arenas",
+  "text": "Polishing animation from playtest feedback; beach arena modelled",
   "phase": "Phase 3 · Bots that play like people",
-  "since": "2026-12-13T06:57:39+10:00"
+  "since": "2026-12-13T07:21:20+10:00"
  },
  "phases": [
   {
@@ -499,6 +499,12 @@
  ],
  "shots": [
   {
+   "file": "shots/20261213-072120-site-walk.jpg",
+   "caption": "Walk cycle after the gait fix: heel strike, roll over the ball, pelvis dips at long strides",
+   "phase": "p4",
+   "date": "2026-12-13T07:21:20+10:00"
+  },
+  {
    "file": "shots/20261213-065739-site-gym.jpg",
    "caption": "Spectator view of a 5v5 in the gym",
    "phase": "p5",
@@ -584,6 +590,16 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-13T07:21:20+10:00",
+   "text": "Playtest fixes: tutorial mouse look and compact card, walk/dodge animation bugs, shorts clipping through the jersey",
+   "kind": "info"
+  },
+  {
+   "date": "2026-12-13T07:21:20+10:00",
+   "text": "Screenshot: Walk cycle after the gait fix: heel strike, roll over the ball, pelvis dips at long strides",
+   "kind": "shot"
+  },
   {
    "date": "2026-12-13T06:57:39+10:00",
    "text": "Screenshot: Spectator view of a 5v5 in the gym",
@@ -846,8 +862,38 @@
   }
  ],
  "repo": {
-  "commits": 17,
+  "commits": 23,
   "recent": [
+   {
+    "sha": "c37909a",
+    "date": "2026-12-13T07:21:06+10:00",
+    "subject": "Add beach model import settings"
+   },
+   {
+    "sha": "388379a",
+    "date": "2026-12-13T07:21:06+10:00",
+    "subject": "Add a tutorial input check scenario to the capture tool"
+   },
+   {
+    "sha": "96bf22c",
+    "date": "2026-12-13T07:21:05+10:00",
+    "subject": "Fix the walk, waist clipping and dodges: pelvis sinks to reach, foot rolls over the ball, bottoms tuck under the top"
+   },
+   {
+    "sha": "5eb5da6",
+    "date": "2026-12-13T07:21:05+10:00",
+    "subject": "Keep the mouse captured in play and shrink the tutorial card to the left edge"
+   },
+   {
+    "sha": "742ffe6",
+    "date": "2026-12-13T07:17:53+10:00",
+    "subject": "Add the Sunset Point beach arena model"
+   },
+   {
+    "sha": "b4da9b9",
+    "date": "2026-12-13T07:00:02+10:00",
+    "subject": "Document the animation approach and add sand and concrete floor shaders"
+   },
    {
     "sha": "7ad1082",
     "date": "2026-12-13T06:57:37+10:00",
@@ -877,42 +923,12 @@
     "sha": "b2107f6",
     "date": "2026-12-13T06:09:19+10:00",
     "subject": "Add shoes, crown, wristbands, glasses, goggles and headphones; rig every wearable"
-   },
-   {
-    "sha": "245fc39",
-    "date": "2026-12-12T20:52:20+10:00",
-    "subject": "Add SoundCraft sound effects, ambience loops, music and footsteps"
-   },
-   {
-    "sha": "ab9cb44",
-    "date": "2026-12-12T20:47:39+10:00",
-    "subject": "Add five tops and four bottoms as fitted, build-keyed garments"
-   },
-   {
-    "sha": "37a70b5",
-    "date": "2026-12-12T20:39:02+10:00",
-    "subject": "Add capture script uid"
-   },
-   {
-    "sha": "4f48f1d",
-    "date": "2026-12-12T20:38:51+10:00",
-    "subject": "Add locker-room menu, play/locker/shop/challenges/stats pages, training range, tutorial, bot sim"
-   },
-   {
-    "sha": "6de3c20",
-    "date": "2026-12-12T20:26:05+10:00",
-    "subject": "Add athlete body, six hair styles, rig and geometry check"
-   },
-   {
-    "sha": "19f0c71",
-    "date": "2026-12-12T20:24:24+10:00",
-    "subject": "Add core gameplay: ball physics, athletes, rules, bots, HUD, aim line, results"
    }
   ],
   "gd_files": 68,
-  "gd_lines": 12869,
+  "gd_lines": 13054,
   "tests": 37,
-  "models": 75,
+  "models": 79,
   "sounds": 135
  }
 }
