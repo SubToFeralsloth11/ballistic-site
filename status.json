@@ -2,11 +2,11 @@
  "project": "Ballistic",
  "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
  "started": "2026-12-12T19:45:00+10:00",
- "updated": "2026-12-12T20:39:32+10:00",
+ "updated": "2026-12-12T20:52:37+10:00",
  "now": {
-  "text": "Bot tuning, then sound effects with SoundCraft",
+  "text": "Polish pass and arena planning while the character is animated",
   "phase": "Phase 3 · Bots that play like people",
-  "since": "2026-12-12T20:39:22+10:00"
+  "since": "2026-12-12T20:52:37+10:00"
  },
  "phases": [
   {
@@ -382,13 +382,17 @@
     },
     {
      "name": "Sound effects made with SoundCraft",
-     "status": "todo",
-     "w": 3
+     "status": "done",
+     "w": 3,
+     "started": "2026-12-12T20:52:37+10:00",
+     "done": "2026-12-12T20:52:37+10:00"
     },
     {
      "name": "Music",
-     "status": "todo",
-     "w": 1
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T20:52:37+10:00",
+     "done": "2026-12-12T20:52:37+10:00"
     }
    ]
   },
@@ -469,7 +473,7 @@
   {
    "name": "CharacterPipeline",
    "status": "running",
-   "note": "Body, 6 hair styles, rig and 9 outfit pieces modelled; animating next",
+   "note": "Body, hair, rig, 5 tops and 4 bottoms done; shoes, hats and animation next",
    "since": "2026-12-12T19:55:02+10:00"
   }
  ],
@@ -530,6 +534,21 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-12T20:52:37+10:00",
+   "text": "52 sounds (135 takes) built in SoundCraft: ball impacts per surface, catches, whistles, crowd, footsteps, UI; 5 music tracks",
+   "kind": "info"
+  },
+  {
+   "date": "2026-12-12T20:52:37+10:00",
+   "text": "Done: Music",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:52:37+10:00",
+   "text": "Done: Sound effects made with SoundCraft",
+   "kind": "done"
+  },
   {
    "date": "2026-12-12T20:39:22+10:00",
    "text": "Screenshot: Training range with targets and ball machine",
@@ -707,8 +726,18 @@
   }
  ],
  "repo": {
-  "commits": 9,
+  "commits": 11,
   "recent": [
+   {
+    "sha": "245fc39",
+    "date": "2026-12-12T20:52:20+10:00",
+    "subject": "Add SoundCraft sound effects, ambience loops, music and footsteps"
+   },
+   {
+    "sha": "ab9cb44",
+    "date": "2026-12-12T20:47:39+10:00",
+    "subject": "Add five tops and four bottoms as fitted, build-keyed garments"
+   },
    {
     "sha": "37a70b5",
     "date": "2026-12-12T20:39:02+10:00",
@@ -755,10 +784,10 @@
     "subject": "Add build plan for Ballistic"
    }
   ],
-  "gd_files": 60,
-  "gd_lines": 10025,
-  "tests": 28,
-  "models": 22,
-  "sounds": 0
+  "gd_files": 61,
+  "gd_lines": 10180,
+  "tests": 30,
+  "models": 25,
+  "sounds": 135
  }
 }
