@@ -2,11 +2,11 @@
  "project": "Ballistic",
  "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
  "started": "2026-12-12T19:45:00+10:00",
- "updated": "2026-12-12T20:05:15+10:00",
+ "updated": "2026-12-12T20:24:35+10:00",
  "now": {
-  "text": "Ball physics, athlete movement and throwing",
-  "phase": "Phase 1 · Movement, throwing, aim line",
-  "since": "2026-12-12T19:55:02+10:00"
+  "text": "Bot simulation and tuning human-like play",
+  "phase": "Phase 3 · Bots that play like people",
+  "since": "2026-12-12T20:24:35+10:00"
  },
  "phases": [
   {
@@ -65,39 +65,45 @@
    "tasks": [
     {
      "name": "Ball physics: gravity, drag, Magnus curve, bounces",
-     "status": "active",
+     "status": "done",
      "w": 2,
      "started": "2026-12-12T19:55:02+10:00",
-     "pct": 70
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Athlete movement, facing and stamina",
-     "status": "active",
+     "status": "done",
      "w": 2,
      "started": "2026-12-12T19:55:02+10:00",
-     "pct": 60
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Charged, curved and wobbling throws",
-     "status": "active",
+     "status": "done",
      "w": 2,
      "started": "2026-12-12T19:55:02+10:00",
-     "pct": 60
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Over-the-shoulder camera with zoom and collision",
-     "status": "todo",
-     "w": 1
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Partial aim line (35% of the flight, jitter)",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Physics and aim-line tests",
-     "status": "todo",
-     "w": 1
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     }
    ]
   },
@@ -108,38 +114,52 @@
    "tasks": [
     {
      "name": "Timed catches, perfect catches and fumbles",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Dodges with invulnerability, duck and hop",
-     "status": "todo",
-     "w": 1
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Blocking with a held ball",
-     "status": "todo",
-     "w": 1
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Outs, sideline queue and returns",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Rounds, best of 5, overtime and line faults",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Grey-box arena and match scene",
-     "status": "todo",
-     "w": 1
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Rule tests for every edge case",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:24:34+10:00"
     }
    ]
   },
@@ -150,33 +170,44 @@
    "tasks": [
     {
      "name": "Perception: view cones, reaction times",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 60,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Personalities and archetypes",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 60,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Human mistakes: misreads, fumbles, panic dodges",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 50,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Team play at higher tiers",
-     "status": "todo",
-     "w": 1
+     "status": "active",
+     "w": 1,
+     "pct": 40,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Tier scaling",
-     "status": "todo",
-     "w": 1
+     "status": "active",
+     "w": 1,
+     "pct": 60,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "200-match bot simulation and stats",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "started": "2026-12-12T20:24:35+10:00"
     }
    ]
   },
@@ -266,13 +297,17 @@
    "tasks": [
     {
      "name": "Coins, XP and level rewards",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 70,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Daily and weekly challenges",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 60,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Rotating shop with 3D preview",
@@ -281,13 +316,17 @@
     },
     {
      "name": "Ranked tiers with promotion and demotion",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 60,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Ball trails and hit effects",
-     "status": "todo",
-     "w": 3
+     "status": "active",
+     "w": 3,
+     "pct": 60,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Stats screen",
@@ -308,23 +347,31 @@
     },
     {
      "name": "HUD: rosters, stamina ring, kill feed",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 70,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Results screen with MVP",
-     "status": "todo",
-     "w": 1
+     "status": "active",
+     "w": 1,
+     "pct": 70,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Full settings screen",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 80,
+     "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Game feel: hit-stop, shake, slow-mo",
-     "status": "todo",
-     "w": 1
+     "status": "active",
+     "w": 1,
+     "pct": 70,
+     "started": "2026-12-12T20:24:35+10:00"
     },
     {
      "name": "Sound effects made with SoundCraft",
@@ -362,8 +409,10 @@
    "tasks": [
     {
      "name": "Touch controls and mobile aim assist",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 50,
+     "started": "2026-12-12T20:24:35+10:00"
     },
     {
      "name": "Mobile renderer preset and UI scaling",
@@ -415,6 +464,24 @@
  ],
  "shots": [
   {
+   "file": "shots/20261212-202435-g-settings.jpg",
+   "caption": "Settings screen",
+   "phase": "p7",
+   "date": "2026-12-12T20:24:35+10:00"
+  },
+  {
+   "file": "shots/20261212-202435-g-match-charging.jpg",
+   "caption": "Charging a throw over the shoulder",
+   "phase": "p1",
+   "date": "2026-12-12T20:24:35+10:00"
+  },
+  {
+   "file": "shots/20261212-202435-g-spectate-b.jpg",
+   "caption": "First full 5v5: bots throwing, hits, kill feed (grey-box stand-ins)",
+   "phase": "p2",
+   "date": "2026-12-12T20:24:35+10:00"
+  },
+  {
    "file": "shots/20261212-200444-menu.jpg",
    "caption": "First menu with the faceted backdrop",
    "phase": "p0",
@@ -428,6 +495,106 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-12T20:24:35+10:00",
+   "text": "28 tests passing: ball physics and every rule edge case",
+   "kind": "info"
+  },
+  {
+   "date": "2026-12-12T20:24:35+10:00",
+   "text": "Screenshot: Settings screen",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-12T20:24:35+10:00",
+   "text": "Screenshot: Charging a throw over the shoulder",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-12T20:24:35+10:00",
+   "text": "Screenshot: First full 5v5: bots throwing, hits, kill feed (grey-box stand-ins)",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-12T20:24:35+10:00",
+   "text": "Started: 200-match bot simulation and stats",
+   "kind": "start"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Phase complete: Phase 2 · Rules and match flow",
+   "kind": "phase"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Rule tests for every edge case",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Grey-box arena and match scene",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Rounds, best of 5, overtime and line faults",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Outs, sideline queue and returns",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Blocking with a held ball",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Dodges with invulnerability, duck and hop",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Timed catches, perfect catches and fumbles",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Phase complete: Phase 1 · Movement, throwing, aim line",
+   "kind": "phase"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Physics and aim-line tests",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Partial aim line (35% of the flight, jitter)",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Over-the-shoulder camera with zoom and collision",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Charged, curved and wobbling throws",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Athlete movement, facing and stamina",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:24:34+10:00",
+   "text": "Done: Ball physics: gravity, drag, Magnus curve, bounces",
+   "kind": "done"
+  },
   {
    "date": "2026-12-12T20:04:44+10:00",
    "text": "Screenshot: First menu with the faceted backdrop",
@@ -455,8 +622,13 @@
   }
  ],
  "repo": {
-  "commits": 5,
+  "commits": 6,
   "recent": [
+   {
+    "sha": "19f0c71",
+    "date": "2026-12-12T20:24:24+10:00",
+    "subject": "Add core gameplay: ball physics, athletes, rules, bots, HUD, aim line, results"
+   },
    {
     "sha": "4b2ed36",
     "date": "2026-12-12T19:55:02+10:00",
@@ -483,10 +655,10 @@
     "subject": "Add build plan for Ballistic"
    }
   ],
-  "gd_files": 24,
-  "gd_lines": 3192,
-  "tests": 4,
-  "models": 0,
+  "gd_files": 48,
+  "gd_lines": 7869,
+  "tests": 28,
+  "models": 12,
   "sounds": 0
  }
 }
