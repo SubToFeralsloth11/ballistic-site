@@ -2,11 +2,11 @@
  "project": "Ballistic",
  "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
  "started": "2026-12-12T19:45:00+10:00",
- "updated": "2026-12-12T20:52:37+10:00",
+ "updated": "2026-12-13T06:54:05+10:00",
  "now": {
-  "text": "Polish pass and arena planning while the character is animated",
+  "text": "Character animation in game; next: gym arena, beach and warehouse",
   "phase": "Phase 3 · Bots that play like people",
-  "since": "2026-12-12T20:52:37+10:00"
+  "since": "2026-12-13T06:54:05+10:00"
  },
  "phases": [
   {
@@ -219,38 +219,52 @@
    "tasks": [
     {
      "name": "Study real throwing, catching and dodging footage",
-     "status": "todo",
-     "w": 1
+     "status": "active",
+     "w": 1,
+     "pct": 80,
+     "started": "2026-12-13T06:54:05+10:00"
     },
     {
      "name": "Base athlete model with LODs",
-     "status": "todo",
-     "w": 3
+     "status": "done",
+     "w": 3,
+     "started": "2026-12-13T06:54:05+10:00",
+     "done": "2026-12-13T06:54:05+10:00"
     },
     {
      "name": "25 wearables (hats, tops, shoes...)",
-     "status": "todo",
-     "w": 3
+     "status": "done",
+     "w": 3,
+     "started": "2026-12-13T06:54:05+10:00",
+     "done": "2026-12-13T06:54:05+10:00"
     },
     {
      "name": "Rig and skin weights",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-13T06:54:05+10:00",
+     "done": "2026-12-13T06:54:05+10:00"
     },
     {
      "name": "Animation set: locomotion, throws, catches, dodges, hits",
-     "status": "todo",
-     "w": 4
+     "status": "done",
+     "w": 4,
+     "started": "2026-12-13T06:54:05+10:00",
+     "done": "2026-12-13T06:54:05+10:00"
     },
     {
      "name": "AthleteVisual: blending, IK, ragdoll hits",
-     "status": "todo",
-     "w": 3
+     "status": "done",
+     "w": 3,
+     "started": "2026-12-13T06:54:05+10:00",
+     "done": "2026-12-13T06:54:05+10:00"
     },
     {
      "name": "Contact sheets, foot-slide and deformation checks",
-     "status": "todo",
-     "w": 1
+     "status": "done",
+     "w": 1,
+     "started": "2026-12-13T06:54:05+10:00",
+     "done": "2026-12-13T06:54:05+10:00"
     }
    ]
   },
@@ -261,8 +275,10 @@
    "tasks": [
     {
      "name": "Ball models for 10 skins",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-13T06:54:05+10:00",
+     "done": "2026-12-13T06:54:05+10:00"
     },
     {
      "name": "School gym arena",
@@ -479,6 +495,24 @@
  ],
  "shots": [
   {
+   "file": "shots/20261213-065405-g-match-play.jpg",
+   "caption": "Rigged athletes in a match",
+   "phase": "p4",
+   "date": "2026-12-13T06:54:05+10:00"
+  },
+  {
+   "file": "shots/20261213-065405-site-throw.jpg",
+   "caption": "Overhand throw: wind-up, release at 0.10 s, follow-through",
+   "phase": "p4",
+   "date": "2026-12-13T06:54:05+10:00"
+  },
+  {
+   "file": "shots/20261213-065405-site-run.jpg",
+   "caption": "Running gait: planted feet, heel kick, arm pump (procedural IK)",
+   "phase": "p4",
+   "date": "2026-12-13T06:54:05+10:00"
+  },
+  {
    "file": "shots/20261212-203922-g-training.jpg",
    "caption": "Training range with targets and ball machine",
    "phase": "p8",
@@ -534,6 +568,61 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Athletes now rigged and animated: IK pose solver, gait with planted feet, 30 actions, all outfits",
+   "kind": "info"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Screenshot: Rigged athletes in a match",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Screenshot: Overhand throw: wind-up, release at 0.10 s, follow-through",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Screenshot: Running gait: planted feet, heel kick, arm pump (procedural IK)",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Done: Ball models for 10 skins",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Done: Contact sheets, foot-slide and deformation checks",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Done: AthleteVisual: blending, IK, ragdoll hits",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Done: Animation set: locomotion, throws, catches, dodges, hits",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Done: Rig and skin weights",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Done: 25 wearables (hats, tops, shoes...)",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-13T06:54:05+10:00",
+   "text": "Done: Base athlete model with LODs",
+   "kind": "done"
+  },
   {
    "date": "2026-12-12T20:52:37+10:00",
    "text": "52 sounds (135 takes) built in SoundCraft: ball impacts per surface, catches, whistles, crowd, footsteps, UI; 5 music tracks",
@@ -726,8 +815,33 @@
   }
  ],
  "repo": {
-  "commits": 11,
+  "commits": 16,
   "recent": [
+   {
+    "sha": "8b73c07",
+    "date": "2026-12-13T06:53:48+10:00",
+    "subject": "Add import settings for ball and gym models"
+   },
+   {
+    "sha": "1e231c4",
+    "date": "2026-12-13T06:53:42+10:00",
+    "subject": "Stand the locker-room athlete on top of the pedestal"
+   },
+   {
+    "sha": "e435683",
+    "date": "2026-12-13T06:53:42+10:00",
+    "subject": "Add AthleteVisual: IK pose solver, planted-foot gait, keyed actions and outfits"
+   },
+   {
+    "sha": "7999b44",
+    "date": "2026-12-13T06:09:22+10:00",
+    "subject": "Model the balls and the gym; use ball meshes for every skin"
+   },
+   {
+    "sha": "b2107f6",
+    "date": "2026-12-13T06:09:19+10:00",
+    "subject": "Add shoes, crown, wristbands, glasses, goggles and headphones; rig every wearable"
+   },
    {
     "sha": "245fc39",
     "date": "2026-12-12T20:52:20+10:00",
@@ -762,32 +876,12 @@
     "sha": "4b2ed36",
     "date": "2026-12-12T19:55:02+10:00",
     "subject": "Set up Godot project: autoloads, input map, theme, loading screen, tests, capture"
-   },
-   {
-    "sha": "8879ba3",
-    "date": "2026-12-12T19:44:26+10:00",
-    "subject": "Allow Blender modelling as fallback when modelz falls short"
-   },
-   {
-    "sha": "5a0bbfd",
-    "date": "2026-12-12T19:43:48+10:00",
-    "subject": "Use full Blender binary path in plan"
-   },
-   {
-    "sha": "67554d4",
-    "date": "2026-12-12T19:43:40+10:00",
-    "subject": "Restrict Blender to rigging and animation with a geometry check"
-   },
-   {
-    "sha": "85b00b5",
-    "date": "2026-12-12T19:35:57+10:00",
-    "subject": "Add build plan for Ballistic"
    }
   ],
-  "gd_files": 61,
-  "gd_lines": 10180,
-  "tests": 30,
-  "models": 25,
+  "gd_files": 66,
+  "gd_lines": 12618,
+  "tests": 37,
+  "models": 75,
   "sounds": 135
  }
 }
