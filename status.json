@@ -2,7 +2,7 @@
  "project": "Ballistic",
  "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
  "started": "2026-12-12T19:45:00+10:00",
- "updated": "2026-12-12T20:39:22+10:00",
+ "updated": "2026-12-12T20:39:32+10:00",
  "now": {
   "text": "Bot tuning, then sound effects with SoundCraft",
   "phase": "Phase 3 · Bots that play like people",
@@ -205,10 +205,10 @@
     },
     {
      "name": "200-match bot simulation and stats",
-     "status": "done",
+     "status": "active",
      "w": 2,
      "started": "2026-12-12T20:24:35+10:00",
-     "done": "2026-12-12T20:39:21+10:00"
+     "pct": 60
     }
    ]
   },
@@ -578,11 +578,6 @@
   {
    "date": "2026-12-12T20:39:22+10:00",
    "text": "Done: 3D locker-room main menu",
-   "kind": "done"
-  },
-  {
-   "date": "2026-12-12T20:39:21+10:00",
-   "text": "Done: 200-match bot simulation and stats",
    "kind": "done"
   },
   {
