@@ -2,7 +2,7 @@
  "project": "Ballistic",
  "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
  "started": "2026-12-12T19:45:00+10:00",
- "updated": "2026-12-12T20:04:44+10:00",
+ "updated": "2026-12-12T20:05:15+10:00",
  "now": {
   "text": "Ball physics, athlete movement and throwing",
   "phase": "Phase 1 · Movement, throwing, aim line",
@@ -454,5 +454,39 @@
    "kind": "start"
   }
  ],
- "repo": {}
+ "repo": {
+  "commits": 5,
+  "recent": [
+   {
+    "sha": "4b2ed36",
+    "date": "2026-12-12T19:55:02+10:00",
+    "subject": "Set up Godot project: autoloads, input map, theme, loading screen, tests, capture"
+   },
+   {
+    "sha": "8879ba3",
+    "date": "2026-12-12T19:44:26+10:00",
+    "subject": "Allow Blender modelling as fallback when modelz falls short"
+   },
+   {
+    "sha": "5a0bbfd",
+    "date": "2026-12-12T19:43:48+10:00",
+    "subject": "Use full Blender binary path in plan"
+   },
+   {
+    "sha": "67554d4",
+    "date": "2026-12-12T19:43:40+10:00",
+    "subject": "Restrict Blender to rigging and animation with a geometry check"
+   },
+   {
+    "sha": "85b00b5",
+    "date": "2026-12-12T19:35:57+10:00",
+    "subject": "Add build plan for Ballistic"
+   }
+  ],
+  "gd_files": 24,
+  "gd_lines": 3192,
+  "tests": 4,
+  "models": 0,
+  "sounds": 0
+ }
 }
