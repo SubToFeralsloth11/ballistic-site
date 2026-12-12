@@ -2,11 +2,11 @@
  "project": "Ballistic",
  "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
  "started": "2026-12-12T19:45:00+10:00",
- "updated": "2026-12-13T06:54:05+10:00",
+ "updated": "2026-12-13T06:57:39+10:00",
  "now": {
-  "text": "Character animation in game; next: gym arena, beach and warehouse",
+  "text": "Modelling the beach and warehouse arenas",
   "phase": "Phase 3 · Bots that play like people",
-  "since": "2026-12-13T06:54:05+10:00"
+  "since": "2026-12-13T06:57:39+10:00"
  },
  "phases": [
   {
@@ -282,8 +282,10 @@
     },
     {
      "name": "School gym arena",
-     "status": "todo",
-     "w": 3
+     "status": "done",
+     "w": 3,
+     "started": "2026-12-13T06:57:38+10:00",
+     "done": "2026-12-13T06:57:38+10:00"
     },
     {
      "name": "Beach court at sunset",
@@ -297,8 +299,10 @@
     },
     {
      "name": "Animated crowd",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 60,
+     "started": "2026-12-13T06:57:38+10:00"
     },
     {
      "name": "Performance pass (60 fps 5v5)",
@@ -495,6 +499,18 @@
  ],
  "shots": [
   {
+   "file": "shots/20261213-065739-site-gym.jpg",
+   "caption": "Spectator view of a 5v5 in the gym",
+   "phase": "p5",
+   "date": "2026-12-13T06:57:39+10:00"
+  },
+  {
+   "file": "shots/20261213-065739-g-match-play.jpg",
+   "caption": "Westfield High gym: maple floor, bleacher crowd, high-bay lights",
+   "phase": "p5",
+   "date": "2026-12-13T06:57:39+10:00"
+  },
+  {
    "file": "shots/20261213-065405-g-match-play.jpg",
    "caption": "Rigged athletes in a match",
    "phase": "p4",
@@ -568,6 +584,21 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-13T06:57:39+10:00",
+   "text": "Screenshot: Spectator view of a 5v5 in the gym",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-13T06:57:39+10:00",
+   "text": "Screenshot: Westfield High gym: maple floor, bleacher crowd, high-bay lights",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-13T06:57:38+10:00",
+   "text": "Done: School gym arena",
+   "kind": "done"
+  },
   {
    "date": "2026-12-13T06:54:05+10:00",
    "text": "Athletes now rigged and animated: IK pose solver, gait with planted feet, 30 actions, all outfits",
@@ -815,8 +846,13 @@
   }
  ],
  "repo": {
-  "commits": 16,
+  "commits": 17,
   "recent": [
+   {
+    "sha": "7ad1082",
+    "date": "2026-12-13T06:57:37+10:00",
+    "subject": "Add the modelled gym arena with maple floor, crowd and merged meshes"
+   },
    {
     "sha": "8b73c07",
     "date": "2026-12-13T06:53:48+10:00",
@@ -871,15 +907,10 @@
     "sha": "19f0c71",
     "date": "2026-12-12T20:24:24+10:00",
     "subject": "Add core gameplay: ball physics, athletes, rules, bots, HUD, aim line, results"
-   },
-   {
-    "sha": "4b2ed36",
-    "date": "2026-12-12T19:55:02+10:00",
-    "subject": "Set up Godot project: autoloads, input map, theme, loading screen, tests, capture"
    }
   ],
-  "gd_files": 66,
-  "gd_lines": 12618,
+  "gd_files": 68,
+  "gd_lines": 12869,
   "tests": 37,
   "models": 75,
   "sounds": 135
