@@ -2,11 +2,11 @@
  "project": "Ballistic",
  "tagline": "Third-person dodgeball. Faceted low poly. Bots that play like people.",
  "started": "2026-12-12T19:45:00+10:00",
- "updated": "2026-12-12T20:24:35+10:00",
+ "updated": "2026-12-12T20:39:22+10:00",
  "now": {
-  "text": "Bot simulation and tuning human-like play",
+  "text": "Bot tuning, then sound effects with SoundCraft",
   "phase": "Phase 3 · Bots that play like people",
-  "since": "2026-12-12T20:24:35+10:00"
+  "since": "2026-12-12T20:39:22+10:00"
  },
  "phases": [
   {
@@ -172,42 +172,43 @@
      "name": "Perception: view cones, reaction times",
      "status": "active",
      "w": 2,
-     "pct": 60,
+     "pct": 85,
      "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Personalities and archetypes",
      "status": "active",
      "w": 2,
-     "pct": 60,
+     "pct": 85,
      "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Human mistakes: misreads, fumbles, panic dodges",
      "status": "active",
      "w": 2,
-     "pct": 50,
+     "pct": 85,
      "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Team play at higher tiers",
      "status": "active",
      "w": 1,
-     "pct": 40,
+     "pct": 85,
      "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Tier scaling",
      "status": "active",
      "w": 1,
-     "pct": 60,
+     "pct": 85,
      "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "200-match bot simulation and stats",
-     "status": "active",
+     "status": "done",
      "w": 2,
-     "started": "2026-12-12T20:24:35+10:00"
+     "started": "2026-12-12T20:24:35+10:00",
+     "done": "2026-12-12T20:39:21+10:00"
     }
    ]
   },
@@ -299,26 +300,28 @@
      "name": "Coins, XP and level rewards",
      "status": "active",
      "w": 2,
-     "pct": 70,
+     "pct": 85,
      "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Daily and weekly challenges",
      "status": "active",
      "w": 2,
-     "pct": 60,
+     "pct": 85,
      "started": "2026-12-12T20:24:34+10:00"
     },
     {
      "name": "Rotating shop with 3D preview",
-     "status": "todo",
-     "w": 2
+     "status": "active",
+     "w": 2,
+     "pct": 85,
+     "started": "2026-12-12T20:39:22+10:00"
     },
     {
      "name": "Ranked tiers with promotion and demotion",
      "status": "active",
      "w": 2,
-     "pct": 60,
+     "pct": 80,
      "started": "2026-12-12T20:24:34+10:00"
     },
     {
@@ -330,8 +333,10 @@
     },
     {
      "name": "Stats screen",
-     "status": "todo",
-     "w": 1
+     "status": "active",
+     "w": 1,
+     "pct": 90,
+     "started": "2026-12-12T20:39:22+10:00"
     }
    ]
   },
@@ -342,8 +347,10 @@
    "tasks": [
     {
      "name": "3D locker-room main menu",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-12T20:39:22+10:00",
+     "done": "2026-12-12T20:39:22+10:00"
     },
     {
      "name": "HUD: rosters, stamina ring, kill feed",
@@ -354,17 +361,17 @@
     },
     {
      "name": "Results screen with MVP",
-     "status": "active",
+     "status": "done",
      "w": 1,
-     "pct": 70,
-     "started": "2026-12-12T20:24:34+10:00"
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:39:22+10:00"
     },
     {
      "name": "Full settings screen",
-     "status": "active",
+     "status": "done",
      "w": 2,
-     "pct": 80,
-     "started": "2026-12-12T20:24:34+10:00"
+     "started": "2026-12-12T20:24:34+10:00",
+     "done": "2026-12-12T20:39:22+10:00"
     },
     {
      "name": "Game feel: hit-stop, shake, slow-mo",
@@ -392,13 +399,17 @@
    "tasks": [
     {
      "name": "Step-by-step tutorial",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-12T20:39:22+10:00",
+     "done": "2026-12-12T20:39:22+10:00"
     },
     {
      "name": "Training range with targets and catch machine",
-     "status": "todo",
-     "w": 2
+     "status": "done",
+     "w": 2,
+     "started": "2026-12-12T20:39:22+10:00",
+     "done": "2026-12-12T20:39:22+10:00"
     }
    ]
   },
@@ -458,11 +469,35 @@
   {
    "name": "CharacterPipeline",
    "status": "running",
-   "note": "Studying reference footage and setting up the mocap source",
+   "note": "Body, 6 hair styles, rig and 9 outfit pieces modelled; animating next",
    "since": "2026-12-12T19:55:02+10:00"
   }
  ],
  "shots": [
+  {
+   "file": "shots/20261212-203922-g-training.jpg",
+   "caption": "Training range with targets and ball machine",
+   "phase": "p8",
+   "date": "2026-12-12T20:39:22+10:00"
+  },
+  {
+   "file": "shots/20261212-203922-g-results.jpg",
+   "caption": "Results: coins counting up, XP, MVP podium",
+   "phase": "p7",
+   "date": "2026-12-12T20:39:22+10:00"
+  },
+  {
+   "file": "shots/20261212-203922-g-menu-shop.jpg",
+   "caption": "Shop: daily and featured items with live preview",
+   "phase": "p6",
+   "date": "2026-12-12T20:39:22+10:00"
+  },
+  {
+   "file": "shots/20261212-203922-g-menu-main.jpg",
+   "caption": "Main menu over the 3D locker room (stand-in athlete)",
+   "phase": "p7",
+   "date": "2026-12-12T20:39:22+10:00"
+  },
   {
    "file": "shots/20261212-202435-g-settings.jpg",
    "caption": "Settings screen",
@@ -495,6 +530,61 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Screenshot: Training range with targets and ball machine",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Screenshot: Results: coins counting up, XP, MVP podium",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Screenshot: Shop: daily and featured items with live preview",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Screenshot: Main menu over the 3D locker room (stand-in athlete)",
+   "kind": "shot"
+  },
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Phase complete: Phase 8 · Tutorial and training",
+   "kind": "phase"
+  },
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Done: Training range with targets and catch machine",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Done: Step-by-step tutorial",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Done: Full settings screen",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Done: Results screen with MVP",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:39:22+10:00",
+   "text": "Done: 3D locker-room main menu",
+   "kind": "done"
+  },
+  {
+   "date": "2026-12-12T20:39:21+10:00",
+   "text": "Done: 200-match bot simulation and stats",
+   "kind": "done"
+  },
   {
    "date": "2026-12-12T20:24:35+10:00",
    "text": "28 tests passing: ball physics and every rule edge case",
@@ -622,8 +712,23 @@
   }
  ],
  "repo": {
-  "commits": 6,
+  "commits": 9,
   "recent": [
+   {
+    "sha": "37a70b5",
+    "date": "2026-12-12T20:39:02+10:00",
+    "subject": "Add capture script uid"
+   },
+   {
+    "sha": "4f48f1d",
+    "date": "2026-12-12T20:38:51+10:00",
+    "subject": "Add locker-room menu, play/locker/shop/challenges/stats pages, training range, tutorial, bot sim"
+   },
+   {
+    "sha": "6de3c20",
+    "date": "2026-12-12T20:26:05+10:00",
+    "subject": "Add athlete body, six hair styles, rig and geometry check"
+   },
    {
     "sha": "19f0c71",
     "date": "2026-12-12T20:24:24+10:00",
@@ -655,10 +760,10 @@
     "subject": "Add build plan for Ballistic"
    }
   ],
-  "gd_files": 48,
-  "gd_lines": 7869,
+  "gd_files": 60,
+  "gd_lines": 10025,
   "tests": 28,
-  "models": 12,
+  "models": 22,
   "sounds": 0
  }
 }
